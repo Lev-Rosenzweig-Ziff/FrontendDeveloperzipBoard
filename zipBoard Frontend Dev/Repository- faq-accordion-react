@@ -1,0 +1,14 @@
+faq-accordion-react/
+├── public/
+│   └── index.html
+├── src/
+│   ├── components/
+│   │   ├── Accordion.jsx
+│   │   ├── FAQPage.jsx
+│   │   └── QuestionItem.jsx
+│   ├── App.jsx
+│   ├── App.scss
+│   ├── index.js
+│   └── index.scss
+├── package.json
+└── README.md

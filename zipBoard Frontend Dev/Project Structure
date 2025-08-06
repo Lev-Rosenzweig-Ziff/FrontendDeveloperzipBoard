@@ -1,0 +1,8 @@
+src/
+├── components/
+│   ├── Accordion.jsx
+│   ├── FAQPage.jsx
+│   └── QuestionItem.jsx
+├── App.jsx
+├── App.scss
+└── index.js
